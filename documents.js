@@ -169,7 +169,7 @@ const DOCUMENTS = {
       { type: "text", value: "TITLE - ADVANCED TEST 007" },
       { type: "text", value: " " },
       { type: "pause", duration: 750 },
-      { type: "image", url: "https://i.postimg.cc/rFJDr6LG/PRI-Advanced-test-007-images-0.jpg", alt: "test_007-photo1" },
+      { type: "image", url: "https://files.catbox.moe/zm8gt9.jpg", alt: "test_007-photo1" },
       { type: "text", value: " " },
       { type: "pause", duration: 750 },
       { type: "image", url: "https://i.postimg.cc/PJDmjSLW/PRI-Advanced-test-007-images-1.jpg", alt: "test_007-photo2" },
